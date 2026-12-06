@@ -1,0 +1,12 @@
+.product-tour h2{font:500 clamp(2.2rem,5vw,4rem)/1.03 Georgia,serif;letter-spacing:-.05em;margin:0}
+.product-tour p{max-width:48ch;margin:1em 0}.tour-jump{display:block;text-align:center;padding:20px;color:var(--ink)}
+.tour-about,.tour-stage{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5%}
+.tour-about,.tour-process,.tour-end{padding:clamp(24px,5vw,74px)}
+.tour-about{background:#f6f2e7;color:#183d2b}.tour-about figure{margin:0;border:1px solid #cbd3c5;background:#fffefa;padding:18px;border-radius:14px}
+.tour-photos,.tour-scores{display:grid;grid-template-columns:1fr 1fr;gap:8px;text-align:center;font-size:.85rem;margin:12px 0}
+.tour-photos img{display:block;width:100%;border-radius:6px}.tour-scores div{border:1px solid #d6ddcf;padding:8px;border-radius:7px}.tour-scores b{display:block;font:28px Georgia,serif}.tour-about figcaption{font-size:.8rem}
+.tour-process{background:#10231c;color:#faf7ec}.tour-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}.tour-process button{background:transparent;color:#e1ebdf;border:1px solid #536e59}.tour-tabs button[aria-pressed=true]{background:#deead8;color:#143723}
+.tour-stage{min-height:210px;border-block:1px solid #466250;padding:24px 0;margin-bottom:16px}.tour-flow{display:flex;align-items:center;justify-content:center;gap:9px;text-align:center;padding:24px 10px;background:#1a3428;border-radius:12px}.tour-flow strong{max-width:11ch}.tour-flow i{position:relative;min-width:28px;width:16%;height:2px;background:#688873}.tour-flow i:after{content:"";position:absolute;top:-3px;left:0;width:8px;height:8px;background:#ffe3a3;border-radius:50%}
+@media(prefers-reduced-motion:no-preference){.tour-flow i.moving:after{animation:report-transfer 1.8s ease-in-out infinite}@keyframes report-transfer{0%{left:0;opacity:0}15%,80%{opacity:1}100%{left:95%;opacity:0}}}
+.tour-end{text-align:center;background:#e1eadb;color:#173b29}.tour-end p{margin:18px auto}.tour-end a{display:inline-block;background:#28694c;color:white;padding:10px 16px;border-radius:8px}
+@media(max-width:650px){.tour-about,.tour-stage{grid-template-columns:1fr;gap:20px}}
